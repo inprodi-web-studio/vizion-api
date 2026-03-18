@@ -8,5 +8,13 @@ module.exports = {
           policies: ["global::userContext"],
         },
       },
+      {
+        method: "POST",
+        path: "/brands",
+        handler: "brand.create",
+        config: {
+          policies: ["global::userContext"],
+        },
+      },
     ],
 };
